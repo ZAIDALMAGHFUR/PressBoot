@@ -15,7 +15,7 @@
           <h3>Create Plastic Type</h3>
           <ol class="breadcrumb">
             <li class="breadcrumb-item"><a href="index.html">Applications</a></li>
-            <li class="breadcrumb-item">Data Master</li>
+            <li class="breadcrumb-item">Data Sampah</li>
             <li class="breadcrumb-item active">Create Plastic Type</li>
           </ol>
         </div>
