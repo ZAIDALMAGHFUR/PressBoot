@@ -73,11 +73,13 @@
                           @endif
                         </td>
                         <td>
-                          <form method="POST" action="{{ route('agensi.activateUser', $item->id) }}">
-                            @csrf
-                            @method('PUT')
-                            <button type="submit" class="btn btn-primary btn-xs"><i class="fa fa-check"></i></button>
-                          </form>
+                            @if ($item->active == 0)
+                                <form method="POST" action="{{ route('agensi.activateUser', $item->id) }}">
+                                    @csrf
+                                    @method('PUT')
+                                    <button type="submit" class="btn btn-primary btn-xs"><i class="fa fa-check"></i></button>
+                                  </form>
+                            @endif
                           <form method="POST" action="{{ route('agensi.delete', $item) }}">
                             @csrf
                             @method('DELETE')
